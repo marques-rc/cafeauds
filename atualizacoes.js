@@ -1,21 +1,27 @@
 window.CAFEAUDS_ATUALIZACOES = {
-  "ultima_varredura": "2026-10-22 15:05",
+  "ultima_varredura": "2026-12-04 09:54",
   "mudancas": [
-    "PAR: 2 proposta(s) nova(s)/alterada(s)",
-    "PCDT: 1 novo(s) e 1 atualizado(s)"
+    "Tabelas vigentes: 3 atualizada(s)",
+    "CFM: 2 norma(s) nova(s)",
+    "PAR: 5 proposta(s) nova(s)/alterada(s)",
+    "PCDT: 8 novo(s) e 12 atualizado(s)"
   ],
   "modulos": {
-    "buscador-tuss-dut.html": "2026-10-06",
+    "buscador-tuss-dut.html": "2026-12-04",
     "resolucoes-ans.html": "2026-09-23",
     "pareceres-ans.html": "2026-07-01",
     "buscador-cid10.html": "2026-06-26",
-    "propostas-atualizacao-rol.html": "2026-10-22",
+    "propostas-atualizacao-rol.html": "2026-12-04",
     "recomendacoes-conitec.html": "2026-07-02",
-    "pcdt-ministerio-saude.html": "2026-10-22",
+    "pcdt-ministerio-saude.html": "2026-12-04",
     "buscador-medicamentos.html": "2026-10-06",
-    "normas-cfm.html": "2026-09-23"
+    "normas-cfm.html": "2026-12-04"
   },
   "historico": [
+    {
+      "quando": "2026-12-04 09:54",
+      "resumo": "Tabelas vigentes: 3 atualizada(s); CFM: 2 norma(s) nova(s); PAR: 5 proposta(s) nova(s)/alterada(s); PCDT: 8 novo(s) e 12 atualizado(s)"
+    },
     {
       "quando": "2026-10-22 15:05",
       "resumo": "PAR: 2 proposta(s) nova(s)/alterada(s); PCDT: 1 novo(s) e 1 atualizado(s)"
@@ -51,10 +57,6 @@ window.CAFEAUDS_ATUALIZACOES = {
     {
       "quando": "2026-08-18 08:16",
       "resumo": "CFM: 1 norma(s) nova(s)"
-    },
-    {
-      "quando": "2026-08-17 08:29",
-      "resumo": "Tabelas vigentes: 1 atualizada(s); Medicamentos ANVISA: 9.872 ativos; CFM: 1 norma(s) nova(s)"
     }
   ]
 };
